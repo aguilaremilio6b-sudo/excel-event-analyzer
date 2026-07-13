@@ -1,3 +1,4 @@
+print("Excel Event Analyzer v1.1")
 import os
 import pandas as pd
 
